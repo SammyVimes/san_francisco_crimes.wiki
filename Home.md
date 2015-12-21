@@ -63,6 +63,10 @@ anaconda for windows.
 
 Необходимо скачать [test.csv и train.csv](https://www.kaggle.com/c/sf-crime/data).
 
+Запустить demo.py
+
+Альтернативно:
+
 Для создания графиков нужно выполнить plot/crime_plot.py.
 
 Для создания карты нужно выполнить map/crime_map.py
