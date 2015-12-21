@@ -61,8 +61,14 @@ anaconda for windows.
 
 ##Демо:
 
+Необходимо скачать [test.csv и train.csv](https://www.kaggle.com/c/sf-crime/data).
+
 Для создания графиков нужно выполнить plot/crime_plot.py.
+
 Для создания карты нужно выполнить map/crime_map.py
+
 Для начала необходимо исполнить скрипт weather.py для подготовки информации о погоде (получится файл в формате JSON).
+
 Затем нужно запустить data-preparation.py, для подготовки тест- и трейн-сетов.
+
 И наконец запуск main.py.
