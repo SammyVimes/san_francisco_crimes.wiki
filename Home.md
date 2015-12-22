@@ -56,8 +56,13 @@ anaconda for windows.
 Для установки необходим компилятор mingw, подробные инструкции в [INSTALL.txt](https://github.com/scipy/scipy/blob/master/INSTALL.rst.txt#windows)
 
 **7. Selenium**
+
 Установка с помощью pip:
 `pip install selenium`
+
+**8. Mozilla Firefox (используется в связке с selenium)**
+
+[Скачать](https://fx.yandex.ru/), установить
 
 ##Демо:
 
